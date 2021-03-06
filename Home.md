@@ -1,3 +1,3 @@
 Welcome to the Prototype2 wiki!
 
-I created a basic car racing scene with the camera that follows the speed of the car. It is a first prototype to test a single car for a racing car game. I have not created any obstacles yet to make it a game. Since it is not a complete game, I wanted to test the speed of the car and get people test if it is good for a racing car game. I used gravity to make the car stay on the road and used wheel colliders to make the car move. 
+I created a basic car racing scene with the camera that follows the car. It is a first prototype to test a single car for a racing car game. I have not created any obstacles yet to make it as a game. Since it is not a complete game, I wanted to test the speed of the car and get people test if it is good for a racing car game. I used gravity to make the car stay on the road and used wheel colliders to make the car move. 
